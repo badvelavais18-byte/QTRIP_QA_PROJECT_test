@@ -45,4 +45,5 @@ out/
 /.nb-gradle/
 
 ### VS Code ### - needed for debugging
-# .vscode/
+# .vscode/app/tmp/
+app/bin/
