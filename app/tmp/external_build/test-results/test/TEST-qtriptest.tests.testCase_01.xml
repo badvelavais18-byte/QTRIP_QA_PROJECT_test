@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="qtriptest.tests.testCase_01" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-06-12T10:19:09" hostname="AVAIS" time="103.299">
+  <properties/>
+  <testcase name="TestCase01[0](testuser@gmail.com, abc@123)" classname="qtriptest.tests.testCase_01" time="40.897"/>
+  <testcase name="TestCase01[1](TESTUSER@gmail.com, 123456.0)" classname="qtriptest.tests.testCase_01" time="31.616"/>
+  <testcase name="TestCase01[2](123_USER_low@gmail.com, QWERTY!!!!)" classname="qtriptest.tests.testCase_01" time="30.778"/>
+  <system-out><![CDATA[registration complete for user: testuser@gmail.com
+2026-06-12T15:49:50.662504600 |  TestCase01  |  Login Flow completed successfully | PASS
+registration complete for user: TESTUSER@gmail.com
+2026-06-12T15:50:22.284312700 |  TestCase01  |  Login Flow completed successfully | PASS
+registration complete for user: 123_USER_low@gmail.com
+2026-06-12T15:50:53.064936700 |  TestCase01  |  Login Flow completed successfully | PASS
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

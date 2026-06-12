@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="qtriptest.tests.testCase_03" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-06-12T10:21:52" hostname="AVAIS" time="144.591">
+  <properties/>
+  <testcase name="TestCase03[0](TC3_1@gmaill.com, abc@123, Bengaluru, Niaboytown, palam, 16-11-2027, 2)" classname="qtriptest.tests.testCase_03" time="48.36"/>
+  <testcase name="TestCase03[1](TC3_2@gmail.com, abc@123, Singapore, Grand Ashland, biden, 26-11-2027, 4)" classname="qtriptest.tests.testCase_03" time="48.055"/>
+  <testcase name="TestCase03[2](TC3_3@gmail.com, abc@123, Bangkok, Tifwales Ferry, prabhu, 26-12-2027, 1)" classname="qtriptest.tests.testCase_03" time="48.171"/>
+  <system-out><![CDATA[Transaction id: 3cb95884e95cc5cd
+Transaction id: 8fd1c0459d24245c
+Transaction id: 081e0df54d358f2a
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

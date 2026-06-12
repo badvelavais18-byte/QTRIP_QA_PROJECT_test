@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="qtriptest.tests.testCase_04" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-06-12T10:24:17" hostname="AVAIS" time="396.612">
+  <properties/>
+  <testcase name="TestCase04[0](TC4_1@gmail.com, abc@123, Bengaluru;Niaboytown;Chicky;01-01-2027;2, Kolkata;Thton;Cha Cha;01-02-2027;3, Malaysia;Wootkentree;Bom Bom;02-12-2027;1)" classname="qtriptest.tests.testCase_04" time="132.501"/>
+  <testcase name="TestCase04[1](TC4_2@gmail.com, abc@321, Bengaluru;Fort Sionnnn;Chicky;01-01-2027;2, Kolkata;North Gelgoon;Cha Cha;01-02-2027;3, Malaysia;Wootkentree;Lya;02-12-2027;1)" classname="qtriptest.tests.testCase_04" time="131.797"/>
+  <testcase name="TestCase04[2](TC4_3@gmail.com, abc@321, Goa;Perthby;Chicky;01-01-2027;2, Bengaluru;Niaboytown;Chicky;01-01-2027;2, Bengaluru;Fort Sionnnn;Chicky;01-01-2027;2)" classname="qtriptest.tests.testCase_04" time="132.311"/>
+  <system-out><![CDATA[TC4_1@gmail.com
+abc@123
+Bengaluru;Niaboytown;Chicky;01-01-2027;2
+Kolkata;Thton;Cha Cha;01-02-2027;3
+Malaysia;Wootkentree;Bom Bom;02-12-2027;1
+TC4_2@gmail.com
+abc@321
+Bengaluru;Fort Sionnnn;Chicky;01-01-2027;2
+Kolkata;North Gelgoon;Cha Cha;01-02-2027;3
+Malaysia;Wootkentree;Lya;02-12-2027;1
+TC4_3@gmail.com
+abc@321
+Goa;Perthby;Chicky;01-01-2027;2
+Bengaluru;Niaboytown;Chicky;01-01-2027;2
+Bengaluru;Fort Sionnnn;Chicky;01-01-2027;2
+Transaction id: c571fda69ca29550
+Transaction id: 97dbfc1e6821a502
+Transaction id: 2329e53031a98526
+Transaction id: b7b44be37b86dd16
+Transaction id: d65f1b74655a2501
+Transaction id: 49c106bbafcbf44f
+Transaction id: e53e25ff51caaf38
+Transaction id: 503ab89e8957b887
+Transaction id: 7a8a9d3046e2eda5
+]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

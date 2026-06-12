@@ -1,31 +1,31 @@
 package qtriptest;
 
+import io.github.bonigarcia.wdm.WebDriverManager;
 import java.net.MalformedURLException;
-import java.net.URL;
 import org.openqa.selenium.WebDriver;
-import org.openqa.selenium.remote.BrowserType;
-import org.openqa.selenium.remote.DesiredCapabilities;
+import org.openqa.selenium.chrome.ChromeDriver;
+import org.openqa.selenium.chrome.ChromeOptions;
 import org.openqa.selenium.remote.RemoteWebDriver;
 
-
 public class DriverSingleton {
-private static RemoteWebDriver driver=null;
-private DriverSingleton(){}
-public static RemoteWebDriver getDriverInstance(String browserType) throws MalformedURLException{
-   if(driver==null){
-    switch(browserType){
-        case "chrome":
-        final DesiredCapabilities capabilities = new DesiredCapabilities();
-        capabilities.setBrowserName(BrowserType.CHROME);
-        driver = new RemoteWebDriver(new URL("http://localhost:8082/wd/hub"), capabilities);
-        driver.manage().window().maximize();
-        break;
-      }
+    private static RemoteWebDriver driver = null;
+    private DriverSingleton() {}
 
+    public static RemoteWebDriver getDriverInstance(String browserType) throws MalformedURLException {
+        if (driver == null) {
+            switch (browserType) {
+                case "chrome":
+                    WebDriverManager.chromedriver().setup();
+                    ChromeOptions options = new ChromeOptions();
+                    driver = new ChromeDriver(options);
+                    driver.manage().window().maximize();
+                    break;
+            }
+        }
+        return driver;
     }
-    return driver;
-  }
-public static WebDriver getDriver() {
-    return null;
-}
+
+    public static WebDriver getDriver() {
+        return null;
+    }
 }

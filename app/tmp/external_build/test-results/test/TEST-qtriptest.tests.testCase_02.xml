@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="qtriptest.tests.testCase_02" tests="3" skipped="0" failures="0" errors="0" timestamp="2026-06-12T10:20:53" hostname="AVAIS" time="59.83">
+  <properties/>
+  <testcase name="TestCase02[0](Bengaluru, Cycling Routes, 6-12 Hours, 1, 9)" classname="qtriptest.tests.testCase_02" time="20.02"/>
+  <testcase name="TestCase02[1](Singapore, Hillside Getaways, 6-12 Hours, 1, 8)" classname="qtriptest.tests.testCase_02" time="19.76"/>
+  <testcase name="TestCase02[2](Goa, Party Spots, 2-6 Hours, 1, 11)" classname="qtriptest.tests.testCase_02" time="20.05"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>

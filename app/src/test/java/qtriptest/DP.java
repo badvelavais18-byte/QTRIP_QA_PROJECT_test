@@ -13,7 +13,7 @@ public class DP {
     @DataProvider(name="DatasetsforQTrip")
     public Object [][] DatasetsforQTrip(Method m) throws IOException{
         try {
-            File flObj = new File("/home/crio-user/workspace/abhisheksinghbhadauria1-ME_QTRIP_QA_V2/app/src/test/resources/DatasetsforQTrip.xlsx");
+            File flObj = new File(System.getProperty("user.dir") + "/src/test/resources/DatasetsforQTrip.xlsx");
             FileInputStream fileInputObj = new FileInputStream(flObj);
             try (XSSFWorkbook wbObj = new XSSFWorkbook(fileInputObj)) {
                 switch (m.getName()) {
